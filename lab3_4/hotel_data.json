@@ -1,0 +1,298 @@
+{
+  "hotels": [
+    {
+      "hotelId": "H001",
+      "name": "如家酒店(南京路步行街店)",
+      "city": "南京",
+      "address": "秦淮区南京路步行街88号",
+      "star": 4,
+      "phone": "025-80000001"
+    },
+    {
+      "hotelId": "H002",
+      "name": "如家酒店(南京钟山风景区店)",
+      "city": "南京",
+      "address": "玄武区钟山风景区中山门大街66号",
+      "star": 5,
+      "phone": "025-80000002"
+    },
+    {
+      "hotelId": "H005",
+      "name": "如家酒店(南京南站店)",
+      "city": "南京",
+      "address": "雨花台区南京南站南广场18号",
+      "star": 4,
+      "phone": "025-80000005"
+    },
+    {
+      "hotelId": "H003",
+      "name": "汉庭酒店(人民广场店)",
+      "city": "上海",
+      "address": "黄浦区西藏中路",
+      "star": 3,
+      "phone": "025-80000003"
+    },
+    {
+      "hotelId": "H004",
+      "name": "维也纳国际酒店",
+      "city": "深圳",
+      "address": "福田区福华路",
+      "star": 3,
+      "phone": "025-80000004"
+    }
+  ],
+  "room_types": [
+    {
+      "roomTypeId": "RT001",
+      "hotelId": "H001",
+      "name": "大床房",
+      "price": 299.0,
+      "desc": "1.8米大床"
+    },
+    {
+      "roomTypeId": "RT002",
+      "hotelId": "H001",
+      "name": "双床房",
+      "price": 359.0,
+      "desc": "两张1.2米床"
+    },
+    {
+      "roomTypeId": "RT003",
+      "hotelId": "H002",
+      "name": "高级大床房",
+      "price": 329.0,
+      "desc": "含双早"
+    },
+    {
+      "roomTypeId": "RT004",
+      "hotelId": "H003",
+      "name": "商务套房",
+      "price": 599.0,
+      "desc": "独立客厅"
+    },
+    {
+      "roomTypeId": "RT005",
+      "hotelId": "H002",
+      "name": "高级双床房",
+      "price": 369.0,
+      "desc": "含双早，两张1.35米床"
+    },
+    {
+      "roomTypeId": "RT006",
+      "hotelId": "H005",
+      "name": "豪华大床房",
+      "price": 459.0,
+      "desc": "高层景观，1.8米大床"
+    },
+    {
+      "roomTypeId": "RT007",
+      "hotelId": "H004",
+      "name": "家庭房",
+      "price": 699.0,
+      "desc": "两张1.5米床，适合家庭入住"
+    },
+    {
+      "roomTypeId": "RT008",
+      "hotelId": "H004",
+      "name": "行政套房",
+      "price": 899.0,
+      "desc": "含行政酒廊权益，独立客厅"
+    },
+    {
+      "roomTypeId": "RT009",
+      "hotelId": "H001",
+      "name": "特惠大床房",
+      "price": 259.0,
+      "desc": "无窗，1.5米大床"
+    },
+    {
+      "roomTypeId": "RT010",
+      "hotelId": "H002",
+      "name": "商务双床房",
+      "price": 389.0,
+      "desc": "可加床，含双早"
+    }
+  ],
+  "inventories": {
+    "RT001_2026-11-26": {
+      "total": 10,
+      "available": 8,
+      "stopSale": false,
+      "price": 299.0
+    },
+    "RT001_2026-11-27": {
+      "total": 10,
+      "available": 6,
+      "stopSale": false,
+      "price": 299.0
+    },
+    "RT001_2026-11-28": {
+      "total": 10,
+      "available": 4,
+      "stopSale": false,
+      "price": 299.0
+    },
+    "RT002_2026-11-26": {
+      "total": 10,
+      "available": 9,
+      "stopSale": false,
+      "price": 359.0
+    },
+    "RT002_2026-11-27": {
+      "total": 10,
+      "available": 7,
+      "stopSale": false,
+      "price": 359.0
+    },
+    "RT002_2026-11-28": {
+      "total": 10,
+      "available": 5,
+      "stopSale": false,
+      "price": 359.0
+    },
+    "RT003_2026-11-26": {
+      "total": 8,
+      "available": 8,
+      "stopSale": false,
+      "price": 329.0
+    },
+    "RT003_2026-11-27": {
+      "total": 8,
+      "available": 5,
+      "stopSale": false,
+      "price": 329.0
+    },
+    "RT003_2026-11-28": {
+      "total": 8,
+      "available": 0,
+      "stopSale": true,
+      "price": 329.0
+    },
+    "RT004_2026-11-26": {
+      "total": 5,
+      "available": 5,
+      "stopSale": false,
+      "price": 599.0
+    },
+    "RT004_2026-11-27": {
+      "total": 5,
+      "available": 3,
+      "stopSale": false,
+      "price": 599.0
+    },
+    "RT004_2026-11-28": {
+      "total": 5,
+      "available": 0,
+      "stopSale": true,
+      "price": 599.0
+    },
+    "RT005_2026-11-26": {
+      "total": 8,
+      "available": 8,
+      "stopSale": false,
+      "price": 369.0
+    },
+    "RT005_2026-11-27": {
+      "total": 8,
+      "available": 6,
+      "stopSale": false,
+      "price": 369.0
+    },
+    "RT005_2026-11-28": {
+      "total": 8,
+      "available": 4,
+      "stopSale": false,
+      "price": 369.0
+    },
+    "RT006_2026-11-26": {
+      "total": 6,
+      "available": 6,
+      "stopSale": false,
+      "price": 459.0
+    },
+    "RT006_2026-11-27": {
+      "total": 6,
+      "available": 4,
+      "stopSale": false,
+      "price": 459.0
+    },
+    "RT006_2026-11-28": {
+      "total": 6,
+      "available": 2,
+      "stopSale": false,
+      "price": 459.0
+    },
+    "RT007_2026-11-26": {
+      "total": 4,
+      "available": 4,
+      "stopSale": false,
+      "price": 699.0
+    },
+    "RT007_2026-11-27": {
+      "total": 4,
+      "available": 3,
+      "stopSale": false,
+      "price": 699.0
+    },
+    "RT007_2026-11-28": {
+      "total": 4,
+      "available": 2,
+      "stopSale": false,
+      "price": 699.0
+    },
+    "RT008_2026-11-26": {
+      "total": 3,
+      "available": 3,
+      "stopSale": false,
+      "price": 899.0
+    },
+    "RT008_2026-11-27": {
+      "total": 3,
+      "available": 2,
+      "stopSale": false,
+      "price": 899.0
+    },
+    "RT008_2026-11-28": {
+      "total": 3,
+      "available": 0,
+      "stopSale": true,
+      "price": 899.0
+    },
+    "RT009_2026-11-26": {
+      "total": 12,
+      "available": 12,
+      "stopSale": false,
+      "price": 259.0
+    },
+    "RT009_2026-11-27": {
+      "total": 12,
+      "available": 10,
+      "stopSale": false,
+      "price": 259.0
+    },
+    "RT009_2026-11-28": {
+      "total": 12,
+      "available": 8,
+      "stopSale": false,
+      "price": 259.0
+    },
+    "RT010_2026-11-26": {
+      "total": 8,
+      "available": 8,
+      "stopSale": false,
+      "price": 389.0
+    },
+    "RT010_2026-11-27": {
+      "total": 8,
+      "available": 6,
+      "stopSale": false,
+      "price": 389.0
+    },
+    "RT010_2026-11-28": {
+      "total": 8,
+      "available": 4,
+      "stopSale": false,
+      "price": 389.0
+    }
+  }
+}
