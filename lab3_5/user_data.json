@@ -1,0 +1,34 @@
+{
+    "888": {
+        "salt": "8bbe0d7bb367bc05e35487ad1f45129b",
+        "passwordHash": "f3d5d65a4bf8ce259edf3f8949c9ac5d566a56d3f1041dfd5ac80911b9cd9e37",
+        "role": "user",
+        "username": "普通顾客",
+        "failedLoginCount": 0,
+        "lockedUntil": null
+    },
+    "admin": {
+        "salt": "0d57b6931eaf2db2872a78a9278637e8",
+        "passwordHash": "cb14f79f290e0f7cb71c485402c29e2e85ddf219137948b2632b63ea15a1f8ff",
+        "role": "admin",
+        "username": "系统管理员",
+        "failedLoginCount": 0,
+        "lockedUntil": null
+    },
+    "test_user": {
+        "salt": "2c1b0818fa8469af0b5cee23b71cd90a",
+        "passwordHash": "522fe92b5be99676c3116bfc803755cc458a487a8593ceafdfe34c0acacb7969",
+        "role": "user",
+        "username": "顾客_test_user",
+        "failedLoginCount": 0,
+        "lockedUntil": null
+    },
+    "llm_user": {
+        "salt": "719219851ba299f244463f9ccaff845b",
+        "passwordHash": "c6f18973dc13a7f9c285eca88808083c321c67db525056279ba097d1c25bdcad",
+        "role": "user",
+        "username": "顾客_llm_user",
+        "failedLoginCount": 0,
+        "lockedUntil": null
+    }
+}

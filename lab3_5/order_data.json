@@ -1,0 +1,179 @@
+{
+    "bookings": {
+        "B_EB1F50F9": {
+            "bookingNo": "B_EB1F50F9",
+            "userId": "888",
+            "hotelId": "H001",
+            "createTime": "2026-11-26 13:56:55",
+            "expireTime": "2026-11-26 13:57:55",
+            "items": [
+                {
+                    "roomTypeId": "RT001",
+                    "date": "2024-12-01",
+                    "price": 299.0
+                },
+                {
+                    "roomTypeId": "RT002",
+                    "date": "2024-12-02",
+                    "price": 359.0
+                }
+            ],
+            "totalAmount": 658.0,
+            "status": "待支付",
+            "idk": "ef29a7bb5b2249d99ca71b0c97702cd1"
+        },
+        "B_12396DB7": {
+            "bookingNo": "B_12396DB7",
+            "userId": "888",
+            "hotelId": "H001",
+            "createTime": "2026-11-26 13:56:55",
+            "expireTime": "2026-11-26 13:57:55",
+            "items": [
+                {
+                    "roomTypeId": "RT001",
+                    "date": "2026-12-01",
+                    "price": 299.0
+                }
+            ],
+            "totalAmount": 299.0,
+            "status": "已退款",
+            "idk": "idk1"
+        },
+        "B_1F367E2D": {
+            "bookingNo": "B_1F367E2D",
+            "userId": "888",
+            "hotelId": "H001",
+            "createTime": "2026-11-26 13:56:55",
+            "expireTime": "2026-11-26 13:57:55",
+            "items": [
+                {
+                    "roomTypeId": "RT001",
+                    "date": "2026-11-28",
+                    "price": 299.0
+                }
+            ],
+            "totalAmount": 299.0,
+            "status": "已退款",
+            "idk": "idk2"
+        },
+        "B_00633E58": {
+            "bookingNo": "B_00633E58",
+            "userId": "888",
+            "hotelId": "H001",
+            "createTime": "2026-11-26 13:56:55",
+            "expireTime": "2026-11-26 13:57:55",
+            "items": [
+                {
+                    "roomTypeId": "RT001",
+                    "date": "2026-11-26",
+                    "price": 299.0
+                }
+            ],
+            "totalAmount": 299.0,
+            "status": "已退款",
+            "idk": "idk3"
+        },
+        "B_8BE19719": {
+            "bookingNo": "B_8BE19719",
+            "userId": "888",
+            "hotelId": "H001",
+            "createTime": "2026-11-26 13:56:55",
+            "expireTime": "2026-11-26 13:54:55",
+            "items": [
+                {
+                    "roomTypeId": "RT001",
+                    "date": "2024-12-05",
+                    "price": 299.0
+                }
+            ],
+            "totalAmount": 299.0,
+            "status": "已取消",
+            "idk": "idk_timeout"
+        },
+        "B_7FD8ECA0": {
+            "bookingNo": "B_7FD8ECA0",
+            "userId": "llm_user",
+            "hotelId": "H001",
+            "createTime": "2026-11-26 13:56:55",
+            "expireTime": "2026-11-26 13:55:55",
+            "items": [
+                {
+                    "roomTypeId": "RT001",
+                    "date": "2024-12-15",
+                    "price": 299.0
+                }
+            ],
+            "totalAmount": 299.0,
+            "status": "已取消",
+            "idk": "idk_e2e_1"
+        },
+        "B_50B3896C": {
+            "bookingNo": "B_50B3896C",
+            "userId": "llm_user",
+            "hotelId": "H001",
+            "createTime": "2026-11-26 13:56:55",
+            "expireTime": "2026-11-26 13:57:55",
+            "items": [
+                {
+                    "roomTypeId": "RT002",
+                    "date": "2026-12-01",
+                    "price": 359.0
+                }
+            ],
+            "totalAmount": 359.0,
+            "status": "已退款",
+            "idk": "idk_e2e_2"
+        },
+        "B_6B9C7EF2": {
+            "bookingNo": "B_6B9C7EF2",
+            "userId": "admin_test",
+            "hotelId": "H001",
+            "createTime": "2026-11-26 13:56:55",
+            "expireTime": "2026-11-26 13:57:55",
+            "items": [
+                {
+                    "roomTypeId": "RT001",
+                    "date": "2026-11-26",
+                    "price": 299.0
+                }
+            ],
+            "totalAmount": 299.0,
+            "status": "已完成",
+            "idk": "idk_0"
+        },
+        "B_602EB06B": {
+            "bookingNo": "B_602EB06B",
+            "userId": "admin_test",
+            "hotelId": "H001",
+            "createTime": "2026-11-26 13:56:59",
+            "expireTime": "2026-11-26 13:57:59",
+            "items": [
+                {
+                    "roomTypeId": "RT001",
+                    "date": "2026-11-26",
+                    "price": 299.0
+                }
+            ],
+            "totalAmount": 299.0,
+            "status": "已完成",
+            "idk": "idk_1"
+        },
+        "B_94EC1775": {
+            "bookingNo": "B_94EC1775",
+            "userId": "admin_test",
+            "hotelId": "H001",
+            "createTime": "2026-11-26 13:57:00",
+            "expireTime": "2026-11-26 13:58:00",
+            "items": [
+                {
+                    "roomTypeId": "RT001",
+                    "date": "2026-11-26",
+                    "price": 299.0
+                }
+            ],
+            "totalAmount": 299.0,
+            "status": "已完成",
+            "idk": "idk_2"
+        }
+    }
+}
