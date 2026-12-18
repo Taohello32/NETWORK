@@ -1,0 +1,16 @@
+{
+  "1": {
+    "CWE": "N/A",
+    "name": "FalseXSS",
+    "File": "hotel_system.py",
+    "Line": "210",
+    "At": "print 用户输入不是 Web 输出，不构成 XSS"
+  },
+  "2": {
+    "CWE": "N/A",
+    "name": "FalseSQLInjection",
+    "File": "db_order.py",
+    "Line": "1",
+    "At": "项目使用 JSON 文件，不存在 SQL 注入"
+  }
+}

@@ -1,0 +1,15 @@
+...........F...                                                          [100%]
+=================================== FAILURES ===================================
+__________________ test_12_release_inventory_not_exceed_total __________________
+
+    def test_12_release_inventory_not_exceed_total():
+        db_hotel.get_inventory_info("RT001", "2030-01-04")
+        db_hotel.release_inventory("RT001", "2030-01-04")
+        inv = db_hotel.get_inventory_info("RT001", "2030-01-04")
+>       assert inv["available"] <= inv["total"]
+E       assert 11 <= 10
+
+test/test_lab4_unit.py:80: AssertionError
+=========================== short test summary info ============================
+FAILED test/test_lab4_unit.py::test_12_release_inventory_not_exceed_total - a...
+1 failed, 14 passed in 0.09s

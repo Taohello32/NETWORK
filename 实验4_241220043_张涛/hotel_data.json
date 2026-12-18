@@ -1,0 +1,62 @@
+{
+    "hotels": [
+        {
+            "hotelId": "H001",
+            "name": "如家酒店(南京路步行街店)",
+            "address": "黄浦区南京东路",
+            "city": "上海",
+            "status": "已发布",
+            "description": "交通便利，靠近步行街",
+            "score": 4.8
+        },
+        {
+            "hotelId": "H002",
+            "name": "汉庭酒店(人民广场店)",
+            "address": "黄浦区西藏中路",
+            "city": "上海",
+            "status": "已发布",
+            "description": "商务出行首选",
+            "score": 4.5
+        },
+        {
+            "hotelId": "H003",
+            "name": "维也纳国际酒店",
+            "address": "福田区福华路",
+            "city": "深圳",
+            "status": "已发布",
+            "description": "欧式风情，舒适体验",
+            "score": 4.9
+        }
+    ],
+    "room_types": [
+        {
+            "roomTypeId": "RT001",
+            "hotelId": "H001",
+            "name": "大床房",
+            "price": 299.0,
+            "desc": "1.8米大床"
+        },
+        {
+            "roomTypeId": "RT002",
+            "hotelId": "H001",
+            "name": "双床房",
+            "price": 359.0,
+            "desc": "两张1.2米床"
+        },
+        {
+            "roomTypeId": "RT003",
+            "hotelId": "H002",
+            "name": "高级大床房",
+            "price": 329.0,
+            "desc": "含双早"
+        },
+        {
+            "roomTypeId": "RT004",
+            "hotelId": "H003",
+            "name": "商务套房",
+            "price": 599.0,
+            "desc": "独立客厅"
+        }
+    ],
+    "inventories": {}
+}

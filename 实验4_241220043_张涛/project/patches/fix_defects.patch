@@ -1,0 +1,29 @@
+--- /tmp/db_hotel_before.py	2026-12-18 09:37:12.883676908 -0500
++++ project/db_hotel.py	2026-12-18 09:34:31.780819788 -0500
+@@ -38,6 +38,11 @@
+             json.dump(data, f, ensure_ascii=False, indent=4)
+ 
+ def search_hotels(keyword: str) -> List[Dict[str, Any]]:
++    if not isinstance(keyword, str):
++        return []
++    keyword = keyword.strip()
++    if not keyword:
++        return []
+     data = _load_data()
+     hotels = data.get("hotels", [])
+     scored_hotels = []
+@@ -119,9 +124,10 @@
+     return False
+ 
+ def release_inventory(room_type_id: str, date: str):
+-    inv_info = get_inventory_info(room_type_id, date)
++    get_inventory_info(room_type_id, date)
+     data = _load_data()
+     inv_key = f"{room_type_id}_{date}"
+-    if inv_key in data["inventories"]:
+-        data["inventories"][inv_key]["available"] += 1
++    inv = data["inventories"].get(inv_key)
++    if inv and inv["available"] < inv["total"]:
++        inv["available"] += 1
+         _save_data(data)
+\ No newline at end of file

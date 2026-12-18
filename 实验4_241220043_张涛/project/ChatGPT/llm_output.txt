@@ -1,0 +1,12 @@
+LLM 分析输出（摘要）
+- CWE-476 None 解引用：defects_injected.py injected_none_deref
+- CWE-772 资源泄漏：defects_injected.py injected_resource_leak
+- CWE-369 除零：defects_injected.py injected_div_zero
+- CWE-78 命令注入：defects_injected.py injected_command_injection
+- CWE-95 eval：defects_injected.py injected_eval
+业务逻辑问题：
+- 超时取消重复释放库存，导致 available 超过 total
+- 幂等键 idk 未生效
+- 待支付取消仍按阶梯退款
+误报：
+- 将 CLI 项目误判为 Web 项目（XSS/SQL 注入）
