@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/kali/Desktop/lab4/实验4_241220043_张涛
+plugins: cov-7.1.0, hypothesis-6.177.1, platformdirs-4.16.0
+collected 15 items
+
+test/test_lab4_unit.py ...............                                   [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.10-final-0 _______________
+
+Name                     Stmts   Miss  Cover   Missing
+------------------------------------------------------
+project/db_evaluate.py      29      0   100%
+project/db_hotel.py        100      6    94%   42, 45, 80, 91, 132-133
+project/db_user.py          60     10    83%   64-72, 86-88
+------------------------------------------------------
+TOTAL                      189     16    92%
+============================== 15 passed in 0.14s ==============================

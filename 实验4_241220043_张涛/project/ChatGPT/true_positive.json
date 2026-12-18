@@ -1,0 +1,37 @@
+{
+  "1": {
+    "CWE": "CWE-476",
+    "name": "NonePointerDereference",
+    "File": "defects_injected.py",
+    "Line": "8",
+    "At": "return hotel[\"name\"]"
+  },
+  "2": {
+    "CWE": "CWE-772",
+    "name": "ResourceLeak",
+    "File": "defects_injected.py",
+    "Line": "11",
+    "At": "f = open(path, \"r\")"
+  },
+  "3": {
+    "CWE": "CWE-369",
+    "name": "DivideByZero",
+    "File": "defects_injected.py",
+    "Line": "17",
+    "At": "return 100 / x"
+  },
+  "4": {
+    "CWE": "CWE-362",
+    "name": "RaceConditionInInventory",
+    "File": "db_hotel.py",
+    "Line": "118",
+    "At": "reserve_inventory 中 get_inventory_info + _load_data + _save_data 非原子"
+  },
+  "5": {
+    "CWE": "CWE-840",
+    "name": "DuplicateInventoryRelease",
+    "File": "hotel_system.py",
+    "Line": "88",
+    "At": "handle_timeout_cancellations 对所有已取消订单重复释放库存"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "1": {
+    "CWE": "CWE-78",
+    "name": "B605:start_process_with_a_shell",
+    "File": "defects_injected.py",
+    "Line": "22",
+    "At": "os.system(\"echo \" + name)"
+  },
+  "2": {
+    "CWE": "CWE-95",
+    "name": "B307:eval",
+    "File": "defects_injected.py",
+    "Line": "25",
+    "At": "return eval(expr)"
+  }
+}

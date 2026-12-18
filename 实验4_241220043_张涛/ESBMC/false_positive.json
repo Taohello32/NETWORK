@@ -1,0 +1,16 @@
+{
+  "1": {
+    "CWE": "N/A",
+    "name": "B101:assert_used",
+    "File": "test_lab4_unit.py",
+    "Line": "35",
+    "At": "assert ..."
+  },
+  "2": {
+    "CWE": "N/A",
+    "name": "B404:import_subprocess",
+    "File": "defects_injected.py",
+    "Line": "3",
+    "At": "import os"
+  }
+}

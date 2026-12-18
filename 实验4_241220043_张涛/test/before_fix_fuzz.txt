@@ -1,0 +1,55 @@
+F..                                                                      [100%]
+=================================== FAILURES ===================================
+___________________________ test_search_hotels_fuzz ____________________________
+
+    @given(st.one_of(st.none(), st.text()))
+>   @settings(max_examples=50)
+                   ^^^
+
+test/fuzz_lab4.py:9: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/fuzz_lab4.py:12: in test_search_hotels_fuzz
+    assert isinstance(db_hotel.search_hotels(kw), list)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+project/db_hotel.py:45: in search_hotels
+    score_name = difflib.SequenceMatcher(None, keyword, h["name"]).ratio()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.14/difflib.py:619: in ratio
+    matches = sum(triple[-1] for triple in self.get_matching_blocks())
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <difflib.SequenceMatcher object at 0x7f50dbfc9e50>
+
+    def get_matching_blocks(self):
+        """Return list of triples describing matching subsequences.
+    
+        Each triple is of the form (i, j, n), and means that
+        a[i:i+n] == b[j:j+n].  The triples are monotonically increasing in
+        i and in j.  New in Python 2.5, it's also guaranteed that if
+        (i, j, n) and (i', j', n') are adjacent triples in the list, and
+        the second is not the last triple in the list, then i+n != i' or
+        j+n != j'.  IOW, adjacent triples never describe adjacent equal
+        blocks.
+    
+        The last triple is a dummy, (len(a), len(b), 0), and is the only
+        triple with n==0.
+    
+        >>> s = SequenceMatcher(None, "abxcd", "abcd")
+        >>> list(s.get_matching_blocks())
+        [Match(a=0, b=0, size=2), Match(a=3, b=2, size=2), Match(a=5, b=4, size=0)]
+        """
+    
+        if self.matching_blocks is not None:
+            return self.matching_blocks
+>       la, lb = len(self.a), len(self.b)
+                 ^^^^^^^^^^^
+E       TypeError: object of type 'NoneType' has no len()
+E       Failing test case: test_search_hotels_fuzz(
+E           kw=None,
+E       )
+
+/usr/lib/python3.14/difflib.py:442: TypeError
+=========================== short test summary info ============================
+FAILED test/fuzz_lab4.py::test_search_hotels_fuzz - TypeError: object of type...
+1 failed, 2 passed in 0.23s

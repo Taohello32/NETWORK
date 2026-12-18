@@ -1,0 +1,23 @@
+{
+  "1": {
+    "CWE": "N/A",
+    "name": "too-few-public-methods",
+    "File": "hotel_system.py",
+    "Line": "12",
+    "At": "class BookingStatus:"
+  },
+  "2": {
+    "CWE": "N/A",
+    "name": "protected-access",
+    "File": "test_lab4_unit.py",
+    "Line": "20",
+    "At": "db_hotel._load_data()"
+  },
+  "3": {
+    "CWE": "N/A",
+    "name": "invalid-name",
+    "File": "db_order.py",
+    "Line": "16",
+    "At": "def _load_orders() -> dict:"
+  }
+}

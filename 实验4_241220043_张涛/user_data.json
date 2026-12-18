@@ -1,0 +1,18 @@
+{
+    "888": {
+        "salt": "8a9dd15047f3f236c5c788e435d8e3bd",
+        "passwordHash": "b039c45a7d5325ebe0545e38e53ae4813dae0314737544aa4c663bc2cac30637",
+        "role": "user",
+        "username": "普通顾客",
+        "failedLoginCount": 0,
+        "lockedUntil": null
+    },
+    "admin": {
+        "salt": "44237cac8c285ef343453b071bb058ac",
+        "passwordHash": "52e97f3bd9ed4b1319174cbbbf9aae3383c42b7510ad36b4e0c948b32eb3e1f8",
+        "role": "admin",
+        "username": "系统管理员",
+        "failedLoginCount": 0,
+        "lockedUntil": null
+    }
+}
